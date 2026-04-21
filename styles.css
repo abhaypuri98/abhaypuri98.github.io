@@ -69,7 +69,7 @@ a:hover { color: var(--hover); text-decoration: underline; }
   display: flex;
   gap: 3rem;
   align-items: flex-start;
-  padding: 3.5rem 0 2.5rem;
+  padding: 1.75rem 0 2rem;
 }
 
 .hero-text { flex: 1; min-width: 0; }
@@ -204,7 +204,7 @@ h2 {
 
 .news-text {
   font-size: 0.84rem;
-  color: #333;
+  color: var(--text);
   line-height: 1.55;
 }
 
@@ -324,7 +324,7 @@ h2 {
 
 .exp-desc {
   font-size: 0.87rem;
-  color: #444;
+  color: var(--text);
   line-height: 1.6;
 }
 
@@ -528,13 +528,12 @@ footer {
   background: none;
   border: none;
   cursor: pointer;
-  padding: 0.3rem;
+  padding: 0.2rem 0.1rem;
   color: var(--muted);
   display: flex;
   align-items: center;
   border-radius: 6px;
   transition: color 0.15s, background 0.15s;
-  margin-left: 0.5rem;
 }
 .theme-toggle:hover { color: var(--link); background: var(--border); }
 .theme-toggle .icon-sun  { display: none; }

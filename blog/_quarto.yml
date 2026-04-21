@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Abhay Puri"
+  navbar:
+    left:
+      - href: ../index.html
+        text: "← abhay puri"
+  page-footer:
+    center: "© 2026 Abhay Puri"
+
+format:
+  html:
+    theme:
+      light: [flatly, _assets/custom.scss]
+      dark:  [darkly, _assets/custom.scss]
+    css: _assets/custom.scss
+    toc: true
+    toc-depth: 3
+    highlight-style: github
+    mainfont: "Inter"
+    fontsize: 0.95em
+    linestretch: 1.7
+    html-math-method: katex
+    smooth-scroll: true
+
+execute:
+  freeze: auto

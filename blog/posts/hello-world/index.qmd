@@ -1,0 +1,34 @@
+---
+title: "Hello World"
+description: "First post — a note on what this blog is for."
+date: 2026-04-21
+author: "Abhay Puri"
+categories: [meta]
+toc: false
+draft: true
+---
+
+This is a placeholder post. Delete or replace it with a real one.
+
+To add a new post:
+
+```bash
+mkdir blog/posts/my-post-slug
+```
+
+Then create `blog/posts/my-post-slug/index.qmd` with:
+
+```yaml
+---
+title: "Your Title"
+description: "One-sentence summary shown in listing."
+date: 2026-05-01
+author: "Abhay Puri"
+categories: [AI security, agents]
+toc: true
+---
+```
+
+Full KaTeX math works out of the box:
+
+$$\min_{x} \; f(x) \quad \text{s.t.} \quad g(x) \leq 0$$

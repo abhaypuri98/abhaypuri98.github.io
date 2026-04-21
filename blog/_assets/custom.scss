@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+$headings-font-weight: 600;
+$link-color: #1772d0;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* Back-link to main site */
+.navbar-brand { font-weight: 600; font-size: 0.9rem; }
+
+/* Post listing */
+.quarto-listing-default .listing-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1.2rem 0;
+}
+
+.quarto-listing-default .listing-item:last-child { border-bottom: none; }
+
+/* Post page */
+#title-block-header { margin-bottom: 2rem; }
+#title-block-header .description { color: #5a6477; font-size: 1rem; }
+
+h1 { font-size: 1.75rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+h3 { font-size: 1rem; }
+
+/* Code blocks */
+pre.sourceCode { font-size: 0.85em; border-radius: 8px; }
+
+/* Callouts */
+.callout { border-radius: 8px; font-size: 0.9rem; }
+
+/* Dark mode tweaks */
+[data-bs-theme=dark] {
+  --bs-link-color: #60a5fa;
+  .listing-item { border-bottom-color: #1e2433; }
+}
