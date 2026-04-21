@@ -16,9 +16,9 @@
     <div class="nav-inner">
       <a href="index.html" class="nav-name">Abhay Puri</a>
       <ul>
-        <li><a href="#about">About</a></li>
+        <li class="li-about"><a href="#about">About</a></li>
         <li><a href="publications.html">Publications</a></li>
-        <li><a href="blog/">Blog</a></li>
+        <li><a href="blog.html">Blog</a></li>
         <li><a href="Resume_Abhay_2026.pdf" target="_blank" rel="noopener">CV</a></li>
         <li>
           <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
@@ -34,6 +34,9 @@
 
     <!-- Hero -->
     <section class="hero" id="about">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="heroCanvas"></canvas>
+      </div>
       <div class="hero-text">
         <h1>Abhay Puri</h1>
         <p class="subtitle">Staff Research Scientist / Engineer &middot; Building Safe &amp; Secure AI Agents &middot; <a href="https://research.servicenow.com/" target="_blank" rel="noopener" style="color:inherit;">ServiceNow AI Research</a></p>
@@ -56,27 +59,27 @@
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
             Email
           </a>
-          <span class="sep">/</span>
+          <span class="sep">&middot;</span>
           <a href="https://scholar.google.com/citations?user=s8vVSvIAAAAJ&hl=en" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M12 3 1 9l4 2.18V17c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-5.82L21 9l-9-6zM5 13.18V11l7 3.82 7-3.82v2.18l-7 3.82-7-3.82zM12 12.82 3.5 8.5 12 4.18 20.5 8.5 12 12.82z"/></svg>
             Scholar
           </a>
-          <span class="sep">/</span>
+          <span class="sep">&middot;</span>
           <a href="https://github.com/abhaypuri98" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
             GitHub
           </a>
-          <span class="sep">/</span>
+          <span class="sep">&middot;</span>
           <a href="https://linkedin.com/in/abhaypuri98" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
           </a>
-          <span class="sep">/</span>
+          <span class="sep">&middot;</span>
           <a href="https://x.com/AbhayPuri98" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             Twitter
           </a>
-          <span class="sep">/</span>
+          <span class="sep">&middot;</span>
           <a href="Resume_Abhay_2026.pdf" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
             CV
@@ -346,16 +349,122 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    /* ── Theme toggle ── */
     (function () {
       const root = document.documentElement;
       const btn  = document.getElementById("themeToggle");
-      const saved = localStorage.getItem("theme");
-      if (saved === "dark") root.setAttribute("data-theme", "dark");
+      if (localStorage.getItem("theme") === "dark") root.setAttribute("data-theme", "dark");
       btn.addEventListener("click", function () {
         const isDark = root.getAttribute("data-theme") === "dark";
         root.setAttribute("data-theme", isDark ? "light" : "dark");
         localStorage.setItem("theme", isDark ? "light" : "dark");
       });
+    })();
+
+    /* ── Particle network ── */
+    (function () {
+      const canvas = document.getElementById("heroCanvas");
+      const ctx    = canvas.getContext("2d");
+      const hero   = canvas.closest(".hero");
+      let W, H, particles, mouse = { x: null, y: null };
+      const MAX_DIST = 140, MOUSE_DIST = 180, COUNT = 55;
+
+      function isDark() {
+        return document.documentElement.getAttribute("data-theme") === "dark";
+      }
+
+      function colors() {
+        return isDark()
+          ? { dot: "rgba(148,180,255,", line: "rgba(148,180,255," }
+          : { dot: "rgba(23,114,208,",  line: "rgba(23,114,208," };
+      }
+
+      function resize() {
+        W = canvas.width  = hero.offsetWidth;
+        H = canvas.height = hero.offsetHeight;
+      }
+
+      function mkParticle() {
+        return {
+          x:  Math.random() * W,
+          y:  Math.random() * H,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          r:  Math.random() * 1.2 + 0.8
+        };
+      }
+
+      function init() {
+        resize();
+        particles = Array.from({ length: COUNT }, mkParticle);
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        const c = colors();
+
+        /* connections between particles */
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const d  = Math.sqrt(dx * dx + dy * dy);
+            if (d < MAX_DIST) {
+              ctx.strokeStyle = c.line + (0.18 * (1 - d / MAX_DIST)).toFixed(3) + ")";
+              ctx.lineWidth = 0.7;
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(particles[j].x, particles[j].y);
+              ctx.stroke();
+            }
+          }
+          /* mouse ripple */
+          if (mouse.x !== null) {
+            const dx = particles[i].x - mouse.x;
+            const dy = particles[i].y - mouse.y;
+            const d  = Math.sqrt(dx * dx + dy * dy);
+            if (d < MOUSE_DIST) {
+              ctx.strokeStyle = c.line + (0.35 * (1 - d / MOUSE_DIST)).toFixed(3) + ")";
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        /* dots */
+        particles.forEach(p => {
+          ctx.fillStyle = c.dot + (isDark() ? "0.5" : "0.4") + ")";
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+      }
+
+      function update() {
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > W) p.vx *= -1;
+          if (p.y < 0 || p.y > H) p.vy *= -1;
+        });
+      }
+
+      function loop() { update(); draw(); requestAnimationFrame(loop); }
+
+      hero.addEventListener("mousemove", e => {
+        const r = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+      });
+      hero.addEventListener("mouseleave", () => { mouse.x = mouse.y = null; });
+
+      window.addEventListener("resize", () => { resize(); });
+      init();
+      loop();
     })();
   </script>
 </body>
